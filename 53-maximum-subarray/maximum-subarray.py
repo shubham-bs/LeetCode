@@ -4,7 +4,6 @@ class Solution:
 
         for i in range(1, len(nums)):
             curr = max(nums[i], curr + nums[i])
-            i += 1
             ans = max(curr, ans)
 
         return ans
